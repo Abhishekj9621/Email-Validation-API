@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+dnspython
+email-validator
+aiosmtplib
+pydantic
+python-dotenv
+loguru
